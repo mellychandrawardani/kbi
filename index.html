@@ -1,0 +1,510 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>PT Keluarga Bahagia Indonesia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: navy hero with emblem panel, tabbed services, centered value cards, about + legality, steps + FAQ, contact cards, blue band. Blue system with one sky accent. */
+:root{
+  --bg:#F3F7FF; --surface:#FFFFFF; --fg:#0B1B3A; --muted:#4F628A; --line:#D8E3F7;
+  --brand:#1550E6; --brand-ink:#FFFFFF; --brand-soft:#E4EDFF; --sky:#38BDF8;
+  --navy:#07163D; --navy-2:#0C2459; --on-navy:#EAF1FF; --on-navy-muted:#A9BDE6;
+  --wa:#12A150; --wa-soft:#DDF6EA;
+  --font-display:"Poppins","Inter",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --shadow:0 18px 40px -22px rgba(10,42,122,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#060F26; --surface:#0D1B42; --fg:#E8EFFF; --muted:#9DB0D6; --line:#1D3069;
+    --brand:#5B8CFF; --brand-ink:#05122E; --brand-soft:#13265C; --sky:#4CC3FA;
+    --navy:#050E26; --navy-2:#0A1D4D; --wa:#34D399; --wa-soft:#0F3B2E;
+    --shadow:0 18px 40px -22px rgba(0,0,0,.7); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#060F26; --surface:#0D1B42; --fg:#E8EFFF; --muted:#9DB0D6; --line:#1D3069;
+  --brand:#5B8CFF; --brand-ink:#05122E; --brand-soft:#13265C; --sky:#4CC3FA;
+  --navy:#050E26; --navy-2:#0A1D4D; --wa:#34D399; --wa-soft:#0F3B2E;
+  --shadow:0 18px 40px -22px rgba(0,0,0,.7); color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-display);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:var(--font-display);transition:transform .15s ease,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:var(--brand-ink);box-shadow:0 12px 26px -12px var(--brand)}
+.btn-ghost{background:transparent;color:var(--on-navy);box-shadow:inset 0 0 0 1.5px rgba(234,241,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.center{text-align:center;margin-inline:auto}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--surface);box-shadow:0 1px 0 var(--line),0 8px 24px -16px rgba(10,42,122,.25)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;min-height:72px;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);font-family:var(--font-display);font-weight:700;font-size:15px;line-height:1.2;letter-spacing:.01em;min-width:0}
+.logo{width:40px;height:40px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;flex:none}
+.nav{display:flex;gap:30px}
+.nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--fg);position:relative;padding-block:6px}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brand);transition:width .2s}
+.nav a:hover::after{width:100%}
+.top .cta-nav{justify-self:end;min-height:42px;padding:0 20px;font-size:14px}
+@media (max-width:980px){.top .wrap{grid-template-columns:minmax(0,1fr) auto}.nav{display:none}}
+@media (max-width:420px){.brand{font-size:13px}.top .cta-nav{padding:0 14px;font-size:13px}}
+
+/* hero */
+.hero{background:var(--navy);color:var(--on-navy);position:relative;overflow:hidden;padding-block:72px 96px}
+.hero::before{content:"";position:absolute;width:680px;height:680px;right:-180px;top:-240px;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(56,189,248,.3),rgba(21,80,230,0) 68%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(56,189,248,.55),transparent)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-grid>*{min-width:0}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800;line-height:1.06}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.hero .lead{margin-top:24px;font-size:18px;color:var(--on-navy-muted);max-width:50ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.legal-line{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:var(--on-navy-muted)}
+.legal-line b{color:var(--on-navy);font-weight:600;overflow-wrap:anywhere}
+
+.emblem{position:relative;aspect-ratio:1/1;max-width:480px;width:100%;margin-inline:auto}
+.emblem::before{content:"";position:absolute;inset:20px -20px -20px 20px;border-radius:34px;background:linear-gradient(135deg,var(--brand),var(--sky));opacity:.85;z-index:0}
+.photo-hero{position:absolute;inset:0;z-index:1;border-radius:34px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.75),0 0 0 6px rgba(255,255,255,.12)}
+.photo-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:47% 30%}
+.emblem .badge{z-index:3}
+.emblem svg{display:block;width:100%;height:auto;overflow:visible}
+.badge{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border-radius:99px;background:var(--surface);color:var(--fg);font-weight:600;font-size:14px;box-shadow:0 18px 36px -16px rgba(0,0,0,.6);white-space:nowrap}
+.badge i{width:28px;height:28px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex:none}
+.b1{top:-4%;left:7%}.b2{top:38%;right:-5%}.b3{bottom:7%;left:-5%}
+@media (max-width:940px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero{padding-block:48px 72px}.emblem{max-width:340px}.b3{left:0}.b2{right:0}}
+@media (max-width:420px){.badge{font-size:12.5px;padding:8px 12px 8px 9px}.b2{right:0}}
+
+/* sections */
+section{padding-block:88px}
+.sec-head{display:grid;gap:12px;max-width:640px;margin-bottom:46px}
+.sec-head.center{justify-items:center}
+.sec-head h2{font-size:clamp(30px,4.2vw,46px);font-weight:700}
+.sec-head p{color:var(--muted);font-size:17.5px}
+
+/* services tabs */
+.svc{display:grid;grid-template-columns:380px 1fr;gap:28px;align-items:start}
+.svc>*{min-width:0}
+.tabs{display:grid;gap:14px}
+.tab{text-align:left;font:inherit;cursor:pointer;border:0;border-radius:18px;padding:22px 24px;background:var(--surface);color:var(--fg);box-shadow:inset 0 0 0 1.5px var(--line);transition:transform .2s,box-shadow .2s,background .2s;display:grid;gap:6px}
+.tab:hover{transform:translateX(4px)}
+.tab b{font-family:var(--font-display);font-size:18.5px;font-weight:700}
+.tab span{font-size:14.5px;color:var(--muted);font-weight:500}
+.tab[aria-selected="true"]{background:var(--brand);color:var(--brand-ink);box-shadow:0 18px 34px -16px var(--brand)}
+.tab[aria-selected="true"] span{color:inherit;opacity:.9}
+.stage{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--surface);border-radius:24px;box-shadow:inset 0 0 0 1px var(--line),var(--shadow);overflow:hidden}
+.art{position:relative;min-height:440px;background:linear-gradient(135deg,var(--navy-2),var(--brand));color:#fff;overflow:hidden}
+.art img.cover{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 40%)}
+.art .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,22,61,0) 65%,rgba(7,22,61,.5))}
+.chip-f{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 9px;border-radius:99px;background:var(--surface);color:var(--fg);font-weight:600;font-size:13.5px;box-shadow:0 14px 28px -14px rgba(0,0,0,.55);white-space:nowrap}
+.chip-f i{width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex:none}
+.stage-body{padding:32px 30px 34px;align-self:center}
+.stage-body h3{font-size:26px;font-weight:700}
+.stage-body p{color:var(--muted);margin-top:10px;font-size:16.5px}
+.stage-body ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+.stage-body li{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;background:var(--brand-soft);padding:11px 14px;border-radius:12px;color:var(--fg)}
+.stage-body li svg{color:var(--brand);flex:none}
+@media (max-width:900px){.svc{grid-template-columns:1fr}.stage{grid-template-columns:1fr}.art{min-height:0;aspect-ratio:4/5;max-height:540px}.stage-body{padding:26px 22px 28px}.tab:hover{transform:none}}
+
+/* why */
+.why{background:var(--surface);box-shadow:inset 0 1px 0 var(--line),inset 0 -1px 0 var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{background:var(--bg);border-radius:22px;padding:0;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.why-photo{aspect-ratio:5/4;overflow:hidden}
+.why-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 30%)}
+.why-body{padding:0 28px 32px;display:grid;gap:14px;align-content:start;position:relative}
+.why-body .ico{margin-top:-29px;box-shadow:0 0 0 6px var(--bg)}
+.why-card:hover{transform:translateY(-6px);box-shadow:inset 0 0 0 1.5px var(--brand),var(--shadow)}
+.ico{width:58px;height:58px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center}
+.why-card h3{font-size:21px;font-weight:700;margin-top:4px}
+.why-card p{color:var(--muted);font-size:15.5px}
+@media (max-width:900px){.why-grid{grid-template-columns:1fr}}
+
+/* about */
+.about{background:var(--navy);color:var(--on-navy);position:relative;overflow:hidden}
+.about::before{content:"";position:absolute;left:-220px;bottom:-280px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(21,80,230,.5),transparent 70%)}
+.about-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-grid>*{min-width:0}
+.about .eyebrow{color:var(--sky)}
+.about h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:12px}
+.about p{color:var(--on-navy-muted);font-size:17px;margin-top:18px}
+.pts{display:grid;gap:14px}
+.pt{display:flex;gap:16px;align-items:center;padding:20px 22px;border-radius:18px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.pt .ico{width:48px;height:48px;background:rgba(56,189,248,.16);color:var(--sky);flex:none}
+.pt b{font-family:var(--font-display);font-size:17px;display:block}
+.pt small{color:var(--on-navy-muted);font-size:14px}
+.pt>div{min-width:0}
+.legal{margin-top:6px;padding:22px;border-radius:18px;background:var(--surface);color:var(--fg);display:grid;gap:14px}
+.legal h3{font-size:17px;font-weight:700;display:flex;align-items:center;gap:10px}
+.legal h3 svg{color:var(--brand);flex:none}
+.legal dl{margin:0;display:grid;gap:10px}
+.legal dl div{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:baseline;padding-top:10px;border-top:1px dashed var(--line)}
+.legal dt{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.legal dd{margin:0;font-family:var(--font-display);font-weight:600;font-size:16px;overflow-wrap:anywhere;user-select:all}
+.about-photo{position:relative;margin-top:30px;border-radius:26px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 30px 60px -30px rgba(0,0,0,.7),0 0 0 5px rgba(255,255,255,.1)}
+.about-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.about-photo .chip-f{left:14px;bottom:14px}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:34px}}
+@media (max-width:460px){.legal dl div{grid-template-columns:1fr;gap:2px}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.step{position:relative;padding-right:22px}
+.step .n{width:48px;height:48px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:18px;position:relative;z-index:1;box-shadow:0 0 0 7px var(--bg)}
+.step::after{content:"";position:absolute;left:48px;right:0;top:23px;height:2px;background:repeating-linear-gradient(90deg,var(--brand) 0 8px,transparent 8px 15px);opacity:.45}
+.step:last-child::after{display:none}
+.step h3{font-size:19px;font-weight:700;margin-top:20px}
+.step p{color:var(--muted);font-size:15px;margin-top:8px}
+@media (max-width:860px){
+  .steps{grid-template-columns:1fr;gap:30px}
+  .step{padding:0 0 0 68px;min-height:50px}
+  .step .n{position:absolute;left:0;top:0}
+  .step::after{left:23px;right:auto;top:48px;bottom:-30px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--brand) 0 8px,transparent 8px 15px)}
+  .step h3{margin-top:0;padding-top:10px}
+}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq-grid>*{min-width:0}
+.faq-list{display:grid;gap:12px}
+details{background:var(--surface);border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);padding:0 22px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:19px 0;font-weight:600;font-size:16.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--brand);font-weight:500;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:20px;font-size:15.5px;overflow-wrap:anywhere}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr;gap:30px}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.contact-grid>*{min-width:0}
+.c-card{background:var(--surface);border-radius:22px;padding:28px;box-shadow:inset 0 0 0 1px var(--line),var(--shadow);display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.c-ico{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;flex:none}
+.c-ico.wa{background:var(--wa-soft);color:var(--wa)}
+.c-ico.loc,.c-ico.mail{background:var(--brand-soft);color:var(--brand)}
+.c-card h3{font-size:20px;font-weight:700}
+.c-card p{color:var(--muted);font-size:15.5px;margin-top:6px}
+.c-card>div{min-width:0;max-width:100%}
+.big-link{display:block;margin-top:12px;font-family:var(--font-display);font-weight:700;font-size:20px;color:var(--brand);text-decoration:none;overflow-wrap:anywhere}
+.big-link:hover{text-decoration:underline}
+.addr{font-weight:600;color:var(--fg);margin-top:12px;font-size:16.5px;line-height:1.5}
+.small{font-size:14px!important;margin-top:8px!important}
+.mini{margin-top:auto;min-height:42px;padding:0 18px;font-size:14px}
+.btn-line{background:var(--brand-soft);color:var(--brand)}
+.band{margin:22px auto 0;border-radius:26px;background:#F5F1E5;color:#0B1B3A;position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;box-shadow:inset 0 0 0 1px rgba(11,27,58,.08),var(--shadow)}
+.band-photo{position:absolute;inset:0 0 0 12%}
+.band-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:100% 25%}
+.band-copy{position:relative;z-index:1;max-width:min(470px,44%);padding:clamp(28px,4vw,52px);display:grid;gap:14px;justify-items:start}
+.band .eyebrow{color:#1550E6}
+.band h2{font-size:clamp(26px,3.2vw,38px);font-weight:700;color:#0B1B3A}
+.band p{color:#3F5078;font-size:17px;overflow-wrap:anywhere}
+.band .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.band .btn-primary{background:#1550E6;color:#fff}
+@media (max-width:860px){
+  .band{display:block;min-height:0}
+  .band-photo{position:relative;inset:auto;aspect-ratio:4/3;margin-left:0}
+  .band-photo img{object-position:100% 30%}
+  .band-photo::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(180deg,rgba(245,241,229,0),#F5F1E5)}
+  .band-copy{max-width:none;padding:6px 24px 32px;margin-top:-6px}
+}
+.btn-white{background:#fff;color:#0A2A7A}
+@media (max-width:980px){.contact-grid{grid-template-columns:1fr}.c-card{flex-direction:row;gap:18px}.mini{display:none}}
+
+footer{background:var(--navy);color:var(--on-navy-muted);font-size:14px;padding-block:40px 48px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:28px 40px}
+footer .wrap>*{min-width:0}
+footer .brand{color:var(--on-navy);font-size:16px}
+footer .brand .logo{background:var(--brand);color:var(--brand-ink)}
+footer p{margin-top:14px;max-width:46ch}
+footer dl{margin:0;display:grid;gap:8px}
+footer dl div{display:grid;grid-template-columns:90px 1fr;gap:10px}
+footer dt{font-weight:700;color:var(--on-navy);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+footer dd{margin:0;overflow-wrap:anywhere}
+.copy{grid-column:1/-1;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:13px}
+@media (max-width:760px){footer .wrap{grid-template-columns:1fr}footer dl div{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#atas" aria-label="PT Keluarga Bahagia Indonesia, ke atas">
+      <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z"/></svg></div>
+      <span>PT KELUARGA BAHAGIA INDONESIA</span>
+    </a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a class="btn btn-primary cta-nav" href="#kontak">Hubungi Kami</a>
+  </div>
+</header>
+
+<main id="atas">
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Keluarga Bahagia Dimulai dari <em>Kepercayaan</em></h1>
+      <p class="lead">PT Keluarga Bahagia Indonesia menyediakan layanan penyalur ART, Babysitter, dan Perawat Lansia profesional yang dapat diandalkan untuk keluarga Indonesia.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#kontak">Hubungi Kami Sekarang</a>
+        <a class="btn btn-ghost" href="#layanan">Pelajari Lebih Lanjut</a>
+      </div>
+      <div class="legal-line">
+        <span>NIB <b>1911260060951</b></span>
+        <span>AHU <b>AHU-0090523.AH.01.01.Tahun 2026</b></span>
+      </div>
+    </div>
+    <div class="emblem">
+      <div class="photo-hero"><img src="img/duo.webp" width="944" height="577" alt="Dua petugas perempuan berseragam biru muda tersenyum di ruang tamu"></div>
+      <div class="badge b1"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i>Berbadan hukum</div>
+      <div class="badge b2"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6l-8-3Z"/></svg></i>Legal &amp; terlatih</div>
+      <div class="badge b3"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></i>Seluruh Indonesia</div>
+    </div>
+  </div>
+</div>
+
+<section id="layanan">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Layanan Kami</span>
+      <h2>Tenaga yang tepat untuk setiap kebutuhan keluarga</h2>
+      <p>Pilih layanan di bawah untuk melihat detailnya.</p>
+    </div>
+    <div class="svc">
+      <div class="tabs" role="tablist" aria-label="Pilihan layanan">
+        <button class="tab" role="tab" id="t0" aria-selected="true" aria-controls="stage" data-i="0"><b>Asisten Rumah Tangga (ART)</b><span>Tenaga kerja profesional dan berpengalaman untuk membantu pekerjaan rumah tangga Anda dengan amanah dan dedikasi.</span></button>
+        <button class="tab" role="tab" id="t1" aria-selected="false" aria-controls="stage" data-i="1"><b>Babysitter Profesional</b><span>Pengasuh anak yang penuh kasih sayang, terlatih, dan dapat diandalkan untuk menjaga buah hati Anda dengan aman.</span></button>
+        <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="stage" data-i="2"><b>Perawat Lansia</b><span>Perawat yang compassionate dan terlatih untuk memberikan perawatan terbaik kepada orang tua Anda dengan penuh perhatian.</span></button>
+      </div>
+      <div class="stage" id="stage" role="tabpanel" aria-labelledby="t0">
+        <div class="art" id="art" aria-hidden="true"></div>
+        <div class="stage-body">
+          <h3 id="sTitle"></h3>
+          <p id="sDesc"></p>
+          <ul id="sList"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Keunggulan</span>
+      <h2>Mengapa Memilih Kami</h2>
+      <p>Komitmen kami adalah memberikan layanan terbaik dengan standar profesional tertinggi.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card">
+        <div class="why-photo"><img src="img/unggul-percaya.webp" width="864" height="1152" loading="lazy" alt="Ibu dan anak menggambar bersama babysitter di ruang keluarga yang hangat" style="--op:50% 38%"></div>
+        <div class="why-body">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z"/></svg></div>
+        <h3>Kepercayaan</h3>
+        <p>Kami memahami bahwa keluarga Anda adalah prioritas utama. Setiap anggota tim kami dipilih dengan cermat dan telah melalui proses verifikasi yang ketat.</p>
+        </div>
+      </article>
+      <article class="why-card">
+        <div class="why-photo"><img src="img/unggul-legal.webp" width="864" height="1152" loading="lazy" alt="Calon petugas menandatangani dokumen bersama staf kantor PT Keluarga Bahagia Indonesia" style="--op:50% 25%"></div>
+        <div class="why-body">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6l-8-3Z"/></svg></div>
+        <h3>Keamanan &amp; Legalitas</h3>
+        <p>Semua tenaga kerja kami legal, terlatih, dan memiliki dokumentasi lengkap. Kami berkomitmen pada standar keamanan tertinggi.</p>
+        </div>
+      </article>
+      <article class="why-card">
+        <div class="why-photo"><img src="img/unggul-profesional.webp" width="864" height="1152" loading="lazy" alt="Babysitter berseragam menyiapkan makanan anak dengan rapi di dapur" style="--op:50% 28%"></div>
+        <div class="why-body">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.2.6 3.5 2.5 3.5 6"/></svg></div>
+        <h3>Profesionalisme</h3>
+        <p>Tim kami terdiri dari profesional berpengalaman yang dedicated untuk memberikan layanan terbaik dengan dedikasi penuh.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tentang" class="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">Tentang Kami</span>
+      <h2>Mitra keluarga Indonesia dalam mencari tenaga rumah tangga</h2>
+      <p>PT Keluarga Bahagia Indonesia adalah penyalur ART, Babysitter, dan Perawat Lansia yang berkantor pusat di Surabaya dan melayani seluruh Indonesia. Kami hadir agar setiap keluarga bisa menemukan tenaga yang amanah dan sesuai kebutuhan.</p>
+      <figure class="about-photo" style="margin-inline:0;margin-bottom:0">
+        <img src="img/tentang-rumah-klien.webp" width="864" height="1152" loading="lazy" alt="Petugas berseragam biru muda diantar staf perusahaan dan disambut hangat oleh pemilik rumah di depan rumah klien">
+        <div class="chip-f"><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i>Diantar langsung ke rumah Anda</div>
+      </figure>
+    </div>
+    <div class="pts">
+      <div class="pt"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Verifikasi ketat</b><small>Setiap tenaga kerja dipilih dengan cermat</small></div></div>
+      <div class="pt"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><div><b>Dokumentasi lengkap</b><small>Tenaga kerja legal dan terlatih</small></div></div>
+      <div class="pt"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Melayani seluruh Indonesia</b><small>Kantor pusat di Surabaya</small></div></div>
+      <div class="legal">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Legalitas Perusahaan</h3>
+        <dl>
+          <div><dt>Nama</dt><dd>PT Keluarga Bahagia Indonesia</dd></div>
+          <div><dt>NIB</dt><dd>1911260060951</dd></div>
+          <div><dt>No. AHU</dt><dd>AHU-0090523.AH.01.01.Tahun 2026</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="alur">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Alur Kerja</span>
+      <h2>Mudah dalam empat langkah</h2>
+      <p>Dari konsultasi sampai tenaga kerja siap membantu keluarga Anda.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Hubungi Kami</h3><p>Sampaikan kebutuhan Anda lewat WhatsApp.</p></div>
+      <div class="step"><div class="n">2</div><h3>Pilih Kandidat</h3><p>Kami menyiapkan kandidat yang sesuai dengan kebutuhan keluarga.</p></div>
+      <div class="step"><div class="n">3</div><h3>Wawancara</h3><p>Kenali kandidat lebih dekat sebelum Anda memutuskan.</p></div>
+      <div class="step"><div class="n">4</div><h3>Mulai Bekerja</h3><p>Setelah sepakat, tenaga kerja siap membantu di rumah Anda.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:10px">
+  <div class="wrap faq-grid">
+    <div class="sec-head" style="margin-bottom:0">
+      <span class="eyebrow">Pertanyaan Umum</span>
+      <h2>Yang sering ditanyakan</h2>
+      <p>Pertanyaan lain? Hubungi kami lewat WhatsApp atau email.</p>
+    </div>
+    <div class="faq-list">
+      <details open><summary>Layanan apa saja yang tersedia?</summary><p>Kami menyediakan Asisten Rumah Tangga (ART), Babysitter Profesional, dan Perawat Lansia.</p></details>
+      <details><summary>Apakah perusahaan ini berbadan hukum?</summary><p>Ya. PT Keluarga Bahagia Indonesia terdaftar dengan NIB 1911260060951 dan nomor AHU-0090523.AH.01.01.Tahun 2026.</p></details>
+      <details><summary>Apakah melayani di luar Surabaya?</summary><p>Ya. Kantor pusat kami di Surabaya, dan kami melayani seluruh Indonesia.</p></details>
+      <details><summary>Bagaimana tenaga kerja diseleksi?</summary><p>Setiap tenaga kerja dipilih dengan cermat, melalui proses verifikasi yang ketat, dan memiliki dokumentasi lengkap.</p></details>
+      <details><summary>Bagaimana cara memesan?</summary><p>Hubungi kami lewat WhatsApp, ceritakan kebutuhan Anda, dan tim kami akan membantu langkah berikutnya.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="kontak" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Kontak</span>
+      <h2>Hubungi Kami</h2>
+      <p>Siap membantu Anda menemukan solusi terbaik untuk keluarga. Hubungi kami melalui berbagai saluran komunikasi.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-card">
+        <div class="c-ico wa"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></div>
+        <div>
+          <h3>Telepon / WhatsApp</h3>
+          <p>Hubungi kami untuk konsultasi cepat</p>
+          <a class="big-link" href="https://wa.me/6282229891679" target="_blank" rel="noopener">082229891679</a>
+        </div>
+        <a class="btn btn-primary mini" href="https://wa.me/6282229891679" target="_blank" rel="noopener">Chat WhatsApp</a>
+      </div>
+      <div class="c-card">
+        <div class="c-ico mail"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+        <div>
+          <h3>Email</h3>
+          <p>Kirim pertanyaan atau kebutuhan Anda</p>
+          <a class="big-link" href="mailto:keluargabi678@gmail.com">keluargabi678@gmail.com</a>
+        </div>
+        <button class="btn btn-line mini" type="button" id="copyMail">Salin email</button>
+      </div>
+      <div class="c-card">
+        <div class="c-ico loc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div>
+          <h3>Lokasi</h3>
+          <p>Kantor pusat kami berlokasi di</p>
+          <div class="addr">Jl. Jelidro Barat Lapangan Blok C No. 5<br>Surabaya</div>
+          <p class="small">Melayani seluruh Indonesia</p>
+        </div>
+      </div>
+    </div>
+    <div class="band">
+      <div class="band-photo"><img src="img/banner-keluarga.webp" width="1344" height="756" loading="lazy" alt="Keluarga tersenyum bersama petugas berseragam biru muda di teras rumah"></div>
+      <div class="band-copy">
+        <h2>Keluarga Bahagia Dimulai dari Kepercayaan</h2>
+        <p>Konsultasikan kebutuhan ART, Babysitter, atau Perawat Lansia Anda sekarang.</p>
+        <div class="acts">
+          <a class="btn btn-primary" href="https://wa.me/6282229891679" target="_blank" rel="noopener">Chat WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <span class="brand"><div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z"/></svg></div><span>PT KELUARGA BAHAGIA INDONESIA</span></span>
+      <p>Penyalur ART, Babysitter, dan Perawat Lansia yang melayani seluruh Indonesia.</p>
+    </div>
+    <dl>
+      <div><dt>Alamat</dt><dd>Jl. Jelidro Barat Lapangan Blok C No. 5, Surabaya</dd></div>
+      <div><dt>Telepon</dt><dd>082229891679</dd></div>
+      <div><dt>Email</dt><dd>keluargabi678@gmail.com</dd></div>
+      <div><dt>NIB</dt><dd>1911260060951</dd></div>
+      <div><dt>No. AHU</dt><dd>AHU-0090523.AH.01.01.Tahun 2026</dd></div>
+    </dl>
+    <div class="copy">© 2026 PT Keluarga Bahagia Indonesia. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var chk = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+  var data = [
+    {t:"Asisten Rumah Tangga (ART)", d:"Tenaga kerja profesional dan berpengalaman untuk membantu pekerjaan rumah tangga Anda dengan amanah dan dedikasi.", l:["Membersihkan rumah","Mencuci & menyetrika","Merapikan & menata"],
+     i:'<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>'},
+    {t:"Babysitter Profesional", d:"Pengasuh anak yang penuh kasih sayang, terlatih, dan dapat diandalkan untuk menjaga buah hati Anda dengan aman.", l:["Menjaga & menemani anak","Menyiapkan makan anak","Menemani bermain & belajar"],
+     i:'<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>'},
+    {t:"Perawat Lansia", d:"Perawat yang compassionate dan terlatih untuk memberikan perawatan terbaik kepada orang tua Anda dengan penuh perhatian.", l:["Pendampingan harian","Membantu aktivitas","Perhatian penuh"],
+     i:'<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z"/></svg>'}
+  ];
+  function star(x,y,r,f){return '<path d="M'+x+' '+(y-r)+'Q'+x+' '+y+' '+(x+r)+' '+y+'Q'+x+' '+y+' '+x+' '+(y+r)+'Q'+x+' '+y+' '+(x-r)+' '+y+'Q'+x+' '+y+' '+x+' '+(y-r)+'Z" fill="'+f+'"/>';}
+  var chkI = '<i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i>';
+  function chipF(txt,pos){return '<div class="chip-f" style="'+pos+'">'+chkI+txt+'</div>';}
+  var photos=[
+    {src:'img/art.webp',alt:'Petugas asisten rumah tangga berseragam biru muda tersenyum sambil mengelap meja dengan kain dan botol semprot',op:'50% 30%',chip:'Rumah bersih &amp; rapi'},
+    {src:'img/babysitter.webp',alt:'Babysitter berseragam biru muda memberi susu botol kepada bayi dalam gendongannya',op:'50% 35%',chip:'Sabar &amp; penyayang anak'},
+    {src:'img/perawat.webp',alt:'Perawat berseragam biru muda mendampingi seorang nenek yang duduk dan tersenyum',op:'50% 35%',chip:'Perhatian penuh'}
+  ];
+  var scenes=photos.map(function(p){return function(){
+    return '<img class="cover" src="'+p.src+'" alt="'+p.alt+'" style="--op:'+p.op+'"><div class="shade"></div>'+chipF(p.chip,'left:14px;bottom:14px');
+  };});
+  var tabs = document.querySelectorAll(".tab");
+  var stage = document.getElementById("stage");
+  function show(n){
+    var s = data[n];
+    document.getElementById("art").innerHTML = scenes[n]();
+    document.getElementById("sTitle").textContent = s.t;
+    document.getElementById("sDesc").textContent = s.d;
+    document.getElementById("sList").innerHTML = s.l.map(function(x){return "<li>" + chk + x + "</li>";}).join("");
+    stage.setAttribute("aria-labelledby", "t" + n);
+    tabs.forEach(function(b,i){ b.setAttribute("aria-selected", i === n ? "true" : "false"); });
+  }
+  tabs.forEach(function(b){ b.addEventListener("click", function(){ show(+b.dataset.i); }); });
+  show(0);
+
+  var cb = document.getElementById("copyMail");
+  cb.addEventListener("click", function(){
+    var addr = "keluargabi678@gmail.com";
+    var done = function(){ cb.textContent = "Tersalin"; setTimeout(function(){ cb.textContent = "Salin email"; }, 2000); };
+    var fail = function(){ cb.textContent = "Salin manual dari teks email"; };
+    try { navigator.clipboard.writeText(addr).then(done, fail); } catch(e){ fail(); }
+  });
+})();
+</script>
+
+</body></html>
